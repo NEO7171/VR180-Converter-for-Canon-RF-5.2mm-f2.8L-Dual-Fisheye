@@ -1,8 +1,10 @@
-﻿# VR180 Converter for Canon RF 5.2mm f/2.8L Dual Fisheye
+# VR180 Converter for Canon RF 5.2mm f/2.8L Dual Fisheye
 
 **DaVinci Resolve OpenFX · Windows x64 · v1.5 Beta** | [Русская версия](README-RU.md)
 
 Turn footage from the **Canon RF 5.2mm f/2.8L Dual Fisheye** lens into stereoscopic VR180 video inside DaVinci Resolve. The plugin maps the two circular images into an 8192 × 4096 side-by-side frame with 4096 × 4096 pixels per eye. It supports automatic vertical alignment, manual adjustments for each eye and NVIDIA CUDA acceleration.
+
+**Use VR180 Converter only in stage 2** to convert the intermediate file to VR180. In stage 1, develop and export the RAW footage without the plugin. We recommend **80–150 Mbps** for H.265 Main10 exports in both stages.
 
 ## Download and installation
 
@@ -29,14 +31,14 @@ These settings assume full-width 8192 × 4320 Canon Cinema RAW footage with both
 | Timeline and output | **8192 × 4320** | **8192 × 4096** |
 | Scaling | Preserve the full frame | Center crop with no resizing |
 | VR180 Converter | Off | One instance per clip |
-| H.265 Main10 starting bitrate | 500–700 Mbps | 200–350 Mbps |
+| Recommended H.265 Main10 bitrate | 80–150 Mbps | 80–150 Mbps |
 
 ### 1. Develop the Canon RAW footage
 
 1. Under **Project Settings → Master Settings**, choose **Custom → 8192 × 4320** and set the source frame rate. Keep Zoom at 1.000 and Position X/Y at zero. Disable stabilization and lens distortion correction.
 2. In **Color → Camera RAW**, use Clip decoding, As Shot white balance and zero sharpening where available. Adjust exposure and apply the same grade to both eyes. For SDR, one option is DaVinci YRGB with a suitable input transform to Rec.709 Gamma 2.4.
 3. If needed, reduce noise before compression. Start with two temporal frames, luma 5–10 and chroma 10–20. Add light spatial reduction only if necessary (luma 2–5, chroma 5–10). Check moving detail for smearing.
-4. In **Deliver → Custom Export**, choose MP4 or QuickTime, **H.265 (HEVC) Main10** and 8192 × 4320. Try **Restrict to** between 500000 and 700000 Kb/s with hardware encoding if supported. Include audio.
+4. In **Deliver → Custom Export**, choose MP4 or QuickTime, **H.265 (HEVC) Main10** and 8192 × 4320. Try **Restrict to** between 80000 and 150000 Kb/s with hardware encoding if supported. Include audio.
 
 We recommend 10-bit HEVC for the intermediate file to balance detail and storage. DNxHR HQX is an alternative if storage permits. Reopen the file and check both circles before continuing.
 
@@ -46,7 +48,7 @@ We recommend 10-bit HEVC for the intermediate file to balance detail and storage
 2. Set **Image Scaling → Input Scaling → Mismatched resolution files → Center crop with no resizing**. This removes 112 rows from the top and bottom without scaling the width. Keep Zoom at 1.000 and Position X/Y at zero.
 3. Apply **VR180 Converter** to each clip individually. The controls are in Russian. **Автокоррекция вертикали** analyzes the first processed frame and stores the vertical correction for that effect instance.
 4. Under **Качество**, choose **Быстро — билинейная** for preview or **Финал — Lanczos** for finer edges at a higher render cost. Apply creative grading and light sharpening after conversion. Inspect at 100% for halos before sharpening further.
-5. Export MP4, H.265 Main10, **8192 × 4096** at the original frame rate. Try 200000–350000 Kb/s if supported by your headset. Match color tags to the grade and check audio.
+5. Export MP4, H.265 Main10, **8192 × 4096** at the original frame rate. Try 80000–150000 Kb/s if supported by your headset. Match color tags to the grade and check audio.
 
 Test a few seconds of motion in your headset before rendering the entire timeline. Select **180° / 3D Side-by-Side** manually if needed. Check vertical alignment, smooth playback and detail in both eyes.
 
