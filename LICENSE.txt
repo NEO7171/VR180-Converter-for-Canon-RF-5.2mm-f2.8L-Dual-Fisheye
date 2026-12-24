@@ -1,0 +1,29 @@
+﻿VR180 Converter for Canon RF 5.2mm f/2.8L Dual Fisheye
+Freeware License / Условия бесплатного использования
+Version 1.5
+
+Начало использования плагина означает принятие этих условий. Если вы не согласны, не используйте плагин.
+
+Правообладатель предоставляет вам безвозмездную неисключительную лицензию на использование этой версии плагина и его установочных скриптов во всём мире на весь срок действия исключительного права. Вы можете устанавливать и запускать плагин на любых своих компьютерах и компьютерах вашей организации, делать резервные копии и использовать его для личных, учебных и коммерческих проектов, включая платную работу для клиентов.
+
+Лицензия не ограничивает использование созданных вами видео и не требует упоминать плагин в титрах. Вы самостоятельно отвечаете за права на материалы, которые обрабатываете.
+
+Без отдельного разрешения правообладателя нельзя распространять, перепродавать, сублицензировать, изменять или включать плагин в другие продукты, кроме случаев, прямо разрешённых применимым законодательством. Можно делиться ссылкой на страницу проекта. Исходный код плагина не предоставляется.
+
+Плагин предоставляется «как есть». В пределах, допускаемых применимым законодательством, правообладатель не гарантирует совместимость с конкретной системой или отсутствие ошибок и не отвечает за ущерб от использования плагина. Обязательные права пользователя сохраняются.
+
+Сторонние компоненты регулируются собственными лицензиями. Условия для OFX Support Library приведены в OFX-Support-LICENSE.txt. При расхождении переводов настоящих условий приоритет имеет русский текст.
+
+English translation
+
+By using the plugin you accept these terms. If you disagree, do not use it.
+
+The rights holder grants you a royalty-free, non-exclusive, worldwide license for the duration of copyright to use this version of the plugin and its installation scripts. You may install and run it on any computers you or your organization control, make backup copies, and use it for personal, educational and commercial projects, including paid client work.
+
+These terms impose no restrictions on your output and require no credit in your videos. You are responsible for the rights to your input material.
+
+Except where applicable law expressly permits otherwise, redistribution, resale, sublicensing, modification and bundling with other products require separate permission from the rights holder. You may share the project link. Plugin source code is not provided.
+
+The plugin is provided as is. To the extent permitted by applicable law, the rights holder makes no warranty of compatibility or error-free operation and accepts no liability for damage arising from use. Mandatory user rights remain unaffected.
+
+Third-party components retain their own licenses. See OFX-Support-LICENSE.txt for the OFX Support Library. The Russian version of these terms prevails in case of discrepancies.
