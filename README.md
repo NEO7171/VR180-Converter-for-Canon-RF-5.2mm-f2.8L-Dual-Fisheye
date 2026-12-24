@@ -1,6 +1,6 @@
 # VR180 Converter for Canon RF 5.2mm f/2.8L Dual Fisheye
 
-**DaVinci Resolve OpenFX · Windows x64 · v1.5 Beta** | [Русская версия](README-RU.md)
+**DaVinci Resolve OpenFX · Windows x64 · v1.5 Beta**
 
 Turn footage from the **Canon RF 5.2mm f/2.8L Dual Fisheye** lens into stereoscopic VR180 video inside DaVinci Resolve. The plugin maps the two circular images into an 8192 × 4096 side-by-side frame with 4096 × 4096 pixels per eye. It supports automatic vertical alignment, manual adjustments for each eye and NVIDIA CUDA acceleration.
 
@@ -8,7 +8,7 @@ Turn footage from the **Canon RF 5.2mm f/2.8L Dual Fisheye** lens into stereosco
 
 ## Download and installation
 
-1. Open **Releases → v1.5 Beta → Assets** and download **VR180-Converter-1.5-Windows-x64.zip**. The GitHub source archives contain documentation only.
+1. [Download VR180 Converter v1.5 Beta for Windows x64](./VR180-Converter-1.5-Windows-x64.zip?raw=true).
 2. Extract the entire ZIP, read the [license](LICENSE.txt) and close Resolve.
 3. Run **Install.cmd** and approve the Windows administrator prompt. Restart Resolve and search for **VR180 Converter** under **OpenFX → VR / Stereo**.
 
@@ -46,8 +46,8 @@ We recommend 10-bit HEVC for the intermediate file to balance detail and storage
 
 1. Import the exported HEVC file. Create a separate timeline, clear **Use Project Settings** and set **8192 × 4096**. Match output scaling to the timeline. Keep the existing color space and avoid applying the input transform twice.
 2. Set **Image Scaling → Input Scaling → Mismatched resolution files → Center crop with no resizing**. This removes 112 rows from the top and bottom without scaling the width. Keep Zoom at 1.000 and Position X/Y at zero.
-3. Apply **VR180 Converter** to each clip individually. The controls are in Russian. **Автокоррекция вертикали** analyzes the first processed frame and stores the vertical correction for that effect instance.
-4. Under **Качество**, choose **Быстро — билинейная** for preview or **Финал — Lanczos** for finer edges at a higher render cost. Apply creative grading and light sharpening after conversion. Inspect at 100% for halos before sharpening further.
+3. Apply **VR180 Converter** to each clip individually. The controls are in Russian. **Automatic vertical alignment** analyzes the first processed frame and stores the vertical correction for that effect instance.
+4. Under **Quality**, choose **Fast — Bilinear** for preview or **Final — Lanczos** for finer edges at a higher render cost. Apply creative grading and light sharpening after conversion. Inspect at 100% for halos before sharpening further.
 5. Export MP4, H.265 Main10, **8192 × 4096** at the original frame rate. Try 80000–150000 Kb/s if supported by your headset. Match color tags to the grade and check audio.
 
 Test a few seconds of motion in your headset before rendering the entire timeline. Select **180° / 3D Side-by-Side** manually if needed. Check vertical alignment, smooth playback and detail in both eyes.
